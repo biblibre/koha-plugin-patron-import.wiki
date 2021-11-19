@@ -10,3 +10,27 @@ Patron-import is a plugin for [Koha](https://koha-community.org/) allowing confi
 
 ## Downloading
 From the [release page](https://github.com/biblibre/koha-plugin-patron-import/releases), download the relevant *.kpz file
+
+## Setup
+
+Once the plugin is installed, you can access the plugin's configuration in the Koha's plugins home page.
+- find the **Patron import** plugin in the table
+- click on *Action -> configure*
+
+Here you can add one or more **imports** and see existing ones.
+Click on *New import* and fill the form as you need
+- The *Import name* can be what you want
+- There is 2 options in *Flow type* but only *CSV file* is currently usable
+- All other form element are described
+
+## Configuration
+- Create new import
+- Define mapping
+    - Field mappings
+    - Value mappings
+    - Matching points
+- Protected and erasables fields
+- Default values
+- Exclusions
+- Deletions
+- Debarments
