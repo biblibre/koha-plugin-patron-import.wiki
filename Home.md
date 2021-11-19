@@ -25,7 +25,7 @@ Click on *New import* and fill the form as you need
 
 ## Configuration
 - [Create new import](https://github.com/biblibre/koha-plugin-patron-import/wiki/Create-new-import)
-- Define mapping
+- [Define mapping](https://github.com/biblibre/koha-plugin-patron-import/wiki/Define-mapping)
     - Field mappings
     - Value mappings
     - Matching points
