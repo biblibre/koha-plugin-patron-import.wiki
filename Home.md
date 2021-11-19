@@ -24,7 +24,7 @@ Click on *New import* and fill the form as you need
 - All other form element are described
 
 ## Configuration
-- Create new import
+- [Create new import](https://github.com/biblibre/koha-plugin-patron-import/wiki/Create-new-import)
 - Define mapping
     - Field mappings
     - Value mappings
