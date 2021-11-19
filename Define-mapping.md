@@ -8,3 +8,5 @@ This data transformation has different optional steps:
 - Field mappings
 - Value mappings
 - Matching points
+
+> Currently, Patron-import only handle CSV source type
