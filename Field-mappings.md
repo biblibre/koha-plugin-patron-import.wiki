@@ -6,6 +6,6 @@ Basically, it means that we will tells Patron-import: *put the content of the in
 ### Accessing mappings page
 Once you [created your import](https://github.com/biblibre/koha-plugin-patron-import/wiki/Create-new-import), you can see it in the plugin configuration home page. In here, click on "mappings" link.
 
-### Add new field mappings
+### Add new field mapping
 
-### Implicit mapping
+### Implicit mappings
