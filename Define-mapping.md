@@ -6,7 +6,8 @@ Whatever the source type you are importing from, Patron-import will tranform the
 
 This data transformation has different optional steps:
 - [Field mappings](https://github.com/biblibre/koha-plugin-patron-import/wiki/Field-mappings)
-- Value mappings
+- [Value mappings](https://github.com/biblibre/koha-plugin-patron-import/wiki/Value-mappings)
+- [Transformation plugins](https://github.com/biblibre/koha-plugin-patron-import/wiki/Transformation-plugins)
 - Matching points
 
 > Currently, Patron-import only handle CSV source type
