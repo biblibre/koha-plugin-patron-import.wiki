@@ -12,3 +12,6 @@ To add a field mapping, enter a field name in the left side od the table (column
 ![Field mapping](img/field-mapping.jpg)
 	
 ### Implicit mappings
+
+If your source field's name match a koha field name, you do not have to explicitly create the mapping. The plugin will implicitly made it.
+I.e surname => surname is not necessary except if you have to apply [value mappings](https://github.com/biblibre/koha-plugin-patron-import/wiki/Value-mappings) or [transformation plugins](https://github.com/biblibre/koha-plugin-patron-import/wiki/Transformation-plugins).
