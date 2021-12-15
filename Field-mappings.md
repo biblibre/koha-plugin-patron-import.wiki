@@ -9,6 +9,6 @@ Once you [created your import](https://github.com/biblibre/koha-plugin-patron-im
 ### Add new field mapping
 To add a field mapping, enter a field name in the left side od the table (column Source field), that should correspond to an existing field in your source data, and select the koha field to map with. Click on add button.
 
-
+![Field mapping](img/field-mapping.jpg)
 	
 ### Implicit mappings
