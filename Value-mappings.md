@@ -12,5 +12,6 @@ The left value (Input value) is the incoming value from your source field. The r
 
 A good example for value mappings is the transformation of category codes to make they match valid koha's categorycodes.
 
+![Value mappings](img/value-mappings.jpg)
 
 In the example above, for the field mapping in destination to categorycode, "Adult" will tranformed to "ADU", "Young" to "YNG" and "Librarian" to "LIB"
