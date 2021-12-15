@@ -21,8 +21,7 @@ I.e surname => surname is not necessary except if you have to apply [value mappi
 You can use tokens in source field column. Tokens are source fields name surrounded by angle bracket. They are used for conditional mappings or conactenation.
 
 ![Concatenation](img/concat_token.jpg)
-
-In the screenshot above, sources fields num and street will be concatenated with ', ' as separator and mapped in the address koha field.
+> In the screenshot above, sources fields num and street will be concatenated with ', ' as separator and mapped in the address koha field.
 
 ![Conditional mapping](img/conditional_token.jpg)
-In the screenshot above, email will be mapped if it is not empty. If it is, id will be.
+> In the screenshot above, email will be mapped if it is not empty. If it is, id will be.
