@@ -7,5 +7,8 @@ Basically, it means that we will tells Patron-import: *put the content of the in
 Once you [created your import](https://github.com/biblibre/koha-plugin-patron-import/wiki/Create-new-import), you can see it in the plugin configuration home page. In here, click on "mappings" link.
 
 ### Add new field mapping
-![Plop](img/field_add.png)
+To add a field mapping, enter a field name in the left side od the table (column Source field), that should correspond to an existing field in your source data, and select the koha field to map with. Click on add button.
+
+
+	
 ### Implicit mappings
