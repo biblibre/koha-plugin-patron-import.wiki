@@ -15,3 +15,11 @@ To add a field mapping, enter a field name in the left side od the table (column
 
 If your source field's name match a koha field name, you do not have to explicitly create the mapping. The plugin will implicitly made it.
 I.e surname => surname is not necessary except if you have to apply [value mappings](https://github.com/biblibre/koha-plugin-patron-import/wiki/Value-mappings) or [transformation plugins](https://github.com/biblibre/koha-plugin-patron-import/wiki/Transformation-plugins).
+
+### Tokens
+
+You can use tokens in source field column. Tokens are source fields name surrounded by angle bracket. They are used for conditional mappings or conactenation.
+
+In the screenshot above, sources fields num and street will be concatenated with ', ' as separator and mapped in the address koha field.
+
+In the screenshot above, email will be mapped if it is not empty. If it is, id will be.
